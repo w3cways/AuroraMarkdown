@@ -42,6 +42,30 @@
 [Bb]uild/
 [Bb]uild-*/
 cmake-build-*/
+/out/
+
+# Local release packages
+/dist/
+/AuroraMarkdown*.zip
+
+# Local UI mockups and design prompts
+/design/
+/assets/ICON.md
+
+# Local environment files and credentials
+.env
+.env.*
+*.env
+!.env.example
+.netrc
+.git-credentials
+
+# Private keys, signing identities and provisioning profiles
+*.pem
+*.key
+*.p12
+*.pfx
+*.mobileprovision
 
 # CMake generated files
 CMakeFiles/
@@ -50,18 +74,41 @@ cmake_install.cmake
 Makefile
 install_manifest.txt
 compile_commands.json
+CMakeUserPresets.json
+CTestTestfile.cmake
+DartConfiguration.tcl
+build.ninja
+.ninja_deps
+.ninja_log
 
 # Temporary files
 *.tmp
 *.log
 *.bak
 *.swp
+__pycache__/
+
+# macOS and Windows metadata
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# Local IDE settings
+.idea/
+.vscode/settings.json
+xcuserdata/
+*.xcuserstate
+.vs/
+*.suo
+*.vcxproj.user
 
 # vcpkg
 vcpkg_installed/
 
 # debug information files
 *.dwo
+*.dSYM/
 
 # test output & cache
 Testing/
